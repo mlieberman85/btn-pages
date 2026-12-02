@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>btn</title>
+    <link rel="stylesheet" href="/btn-pages/theme-5880eb67e30850b6.css" integrity="sha384-5olVO+OX+MumjiyE1uRRkIWQ4KtIRz6UbFwpbGGTtI05dmiJRmNHDlAxVrZdr3qW"/>
+    <link rel="stylesheet" href="/btn-pages/base-3b04de9b35ed37a4.css" integrity="sha384-D8+S+eYOSNz+NFk2bc6S7+0jnPRombv0yyHGrqQ51TU2BCI5SsKVl0I1Ektx1XeI"/>
+    <link rel="stylesheet" href="/btn-pages/elements-eea023ee28b25f27.css" integrity="sha384-/UxF/5iGa1CjpfRFRDwTx9UbWWmm/bJ1GK5ftANEZ6eiAYqeEwjYzNsTr1hCDsYY"/>
+    <link rel="stylesheet" href="/btn-pages/layout-a0e57ab203597ca5.css" integrity="sha384-xEMTOYKYcU3cY1hJ2jTmAHfFtO4ZDOfaoP8QNUUChTtqDILDxrTzq3UbVQFrT+Bh"/>
+    <link rel="stylesheet" href="/btn-pages/pages-bc4926fa63d89fd5.css" integrity="sha384-A2j7yj/mYDTegLDlR3U3h5iBTk+zQM2kIhh9qYruFG+/JqUJIrj6gDQvw6U4k5Jv"/>
+    <link rel="stylesheet" href="/btn-pages/skins-f5b7dba4be9229a1.css" integrity="sha384-bIFYws9QiFuP9YjTfjRI0bigiiZXLzdE5RhXPWKkGQ6jahhWRusLGJCR+RkeONrg"/>
+    
+    
+    <script>window.btnRemote = () => import("./remote/btn_remote.e1efa747.js");</script>
+    
+<script type="module">
+import init, * as bindings from '/btn-pages/btn-client-f12048b31e2a4bdf.fd7ace21.js';
+
+const wasm = await init({ module_or_path: '/btn-pages/btn-client-74b33517275c4ec6_bg.485fe36c.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+  <link rel="modulepreload" href="/btn-pages/btn-client-f12048b31e2a4bdf.fd7ace21.js" crossorigin="anonymous" integrity="sha384-afS9gcVKinLq5F0qZLhXlDkOGAmpCA1GGiq7sQO5EE9fZB5mxwHDBYOIqZka/RSC"><link rel="preload" href="/btn-pages/btn-client-74b33517275c4ec6_bg.485fe36c.wasm" crossorigin="anonymous" integrity="sha384-6s9WND41idKn/AbbyndHjy29btqZzSFsxITBHfgbnvKO+UuAjRvM/m5dGT844/8Y" as="fetch" type="application/wasm"></head>
+  <body></body>
+</html>
